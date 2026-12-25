@@ -1,0 +1,25 @@
+{
+  "name": "Concentrado de Brigada UMM",
+  "short_name": "UMM Ruta 47",
+  "description": "Sistema modular offline-first de registro, captura y reportes para Brigada UMM - IMSS-Bienestar Campeche",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f6f5",
+  "theme_color": "#0b5c46",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
